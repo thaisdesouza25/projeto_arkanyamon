@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+    <title>Cartinhas ArkanyaMon</title>
+    <link rel="shortcut icon" href="image/mascara_arkanis-removebg-preview16x16.png" type="image/x-icon">
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+    <meta name="description" content="Este projeto recria um deck de cartas de ArkanyaMon">
+    <meta name="keywords" content="Cartinhas, jogo, arkanis">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta http-equiv="X-UA-Compatible" content="IE=7">
+    <meta name="author" content="Thaís de Souza">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+    <header class="cabecalho">
+        <h1 class="titulo">ArkanyaMon!</h1>
+    </header>
+    <main class="slider">
+
+        <button class="btn-seta btn-voltar" id="btn-voltar">
+            <img src="image/seta_esquerda.png" alt="seta-voltar">
+        </button>
+
+        <ul class="lista-personagens">
+            <li class="cartao fundo-1 selecionado">
+                <div class="carta-virada"></div>
+
+                <h2 class="nome">Bagi EX (TIPO MEDO)</h2>
+
+                <div class="nivel-carta">
+                    <span class="estrelamedo"></span>
+                    <span class="estrelamedo"></span>
+                    <span class="estrelamedo"></span>
+                    <span class="estrelamedo"></span>
+                </div>
+
+                <img src="image/cartabagi.jpg" alt="Bagi EX (TIPO MEDO)" class="imagem-carta">
+
+                <div class="informacoes">
+                    <p class="descricao">
+                        HABILIDADE: Nuke: <br>Com as explosôes do seu ataque, todos os cards expostos do seu Oponente
+                        recebem +10 de dano <br>(Descarta 3 Energias.)
+                    </p>
+                    <div class="informacoes-ataque">
+                        <span>ATK/ 150</span>
+                        <span>DAF/ 170</span>
+
+                    </div>
+                </div>
+            </li>
+
+            <li class="cartao fundo-2">
+                <div class="carta-virada"></div>
+
+                <h2 class="nome">Malena EX (TIPO ARKANYA)</h2>
+
+                <div class="nivel-carta">
+                    <span class="estrelaarkanya"></span>
+                    <span class="estrelaarkanya"></span>
+                    <span class="estrelaarkanya"></span>
+                    <span class="estrelaarkanya"></span>
+                </div>
+
+                <img src="image/cartamalena.jpg" alt="Malena EX (TIPO ARKANYA)" class="imagem-carta" />
+
+                <div class="informacoes">
+
+                    <p class="descricao">
+                        HABILIDADE: Lankya: Reproduza o ataque de maior dano dos Especialistas em mãos do seu Oponente,
+                        e use-o como ataque.
+                    </p>
+
+                    <div class="informacoes-ataque">
+                        <span>ATK/ 90</span>
+                        <span>DEF/ 170</span>
+                    </div>
+                </div>
+            </li>
+
+            <li class="cartao fundo-3">
+                <div class="carta-virada"></div>
+
+                <h2 class="nome">Gabepeixe EX (TIPO OBSTINADO)</h2>
+
+                <div class="nivel-carta">
+                    <span class="estrelaobstinado"></span>
+                    <span class="estrelaobstinado"></span>
+                    <span class="estrelaobstinado"></span>
+                    <span class="estrelaobstinado"></span>
+                </div>
+
+                <img src="image/cartagabepeixe.jpg" alt="Gabepeixe EX (TIPO OBSTINADO)" class="imagem-carta" />
+
+                <div class="informacoes">
+                    <p class="descricao">
+                        HABILIDADE: Treino Imediato: Jogue uma moeda, se der CARA, faça um treinamento aumentando o dano
+                        do ataqque do seu Especialista ativo em +20
+                    </p>
+
+                    <div class="informacoes-ataque">
+                        <span>ATK/ 100</span>
+                        <span>DEF/ 180</span>
+                    </div>
+                </div>
+            </li>
+
+            <li class="cartao fundo-4">
+                <div class="carta-virada"></div>
+                <h2 class="nome">Jvnq EX (TIPO ÉSSYS)</h2>
+
+                <div class="nivel-carta">
+                    <span class="estrelaessys"></span>
+                    <span class="estrelaessys"></span>
+                    <span class="estrelaessys"></span>
+                </div>
+
+                <img src="image/cartajvnq.jpg" alt="Jvnq EX (TIPO ÉSSYS)" class="imagem-carta" />
+
+                <div class="informacoes">
+                    <p class="descricao">
+                        HABILIDADE: Diplomacia: Jogue uma moeda, caso caia CARA, converse com o Expecialista ativo
+                        Oponente e faça ele voltar ao Banco.
+                    </p>
+
+                    <div class="informacoes-ataque">
+                        <span>ATK/ 150</span>
+                        <span>DEF/ 140</span>
+                    </div>
+                </div>
+            </li>
+
+            <li class="cartao fundo-5">
+                <div class="carta-virada"></div>
+
+                <h2 class="nome">MeiaUm EX (TIPO DILUIÇÃO)</h2>
+
+                <div class="nivel-carta">
+                    <span class="estreladiluicao"></span>
+                    <span class="estreladiluicao"></span>
+                    <span class="estreladiluicao"></span>
+                </div>
+
+                <img src="image/cartameiaum.jpg" alt="MeiaUm EX (TIPO DILUIÇÃO)" class="imagem-carta" />
+
+                <div class="informacoes">
+                    <p class="descricao">
+                        HABILIDADE: Balada: Jogue uma moeda, caso caia CARA, o Especialista ativo do oponente está
+                        atordoado de tanto dançar.
+                    </p>
+                    <div class="informacoes-ataque">
+                        <span>ATK/ 60</span>
+                        <span>DEF/ 140</span>
+                    </div>
+                </div>
+            </li>
+
+            <li class="cartao fundo-6">
+                <div class="carta-virada"></div>
+
+                <h2 class="nome">Funbabe EX (TIPO ARKA)</h2>
+
+                <div class="nivel-carta">
+                    <span class="estrelaarka"></span>
+                    <span class="estrelaarka"></span>
+                    <span class="estrelaarka"></span>
+                    <span class="estrelaarka"></span>
+                </div>
+
+                <img src="image/cartafunbabe.jpg" alt="Funbabe EX (TIPO ARKA)" class="imagem-carta" />
+
+                <div class="informacoes">
+                    <p class="descricao">
+                        Habilidade: Dimencional: Com o poder de outras dimenções, esse ataque pode ser usado, mesmo que
+                        essa carta esteja no Banco. (Dá um dano de 10 em si mesmo)
+                    </p>
+
+                    <div class="informacoes-ataque">
+                        <span>ATK/ 130</span>
+                        <span>DEF/ 2800</span>
+                    </div>
+                </div>
+            </li>
+
+            <li class="cartao fundo-7">
+                <div class="carta-virada"></div>
+
+                <h2 class="nome">Ljoga EX (TIPO GANGUE)</h2>
+
+                <div class="nivel-carta">
+                    <span class="estrelagangue"></span>
+                    <span class="estrelagangue"></span>
+                    <span class="estrelagangue"></span>
+                </div>
+
+                <img src="image/cartaljoga.jpg" alt="Ljoga EX (TIPO GANGUE)" class="imagem-carta" />
+
+                <div class="informacoes">
+                    <p class="descricao">
+                        HABILIDADE: Calvou: Deixe seu oponente CALVO! Causando 90 de dano.
+                    </p>
+
+                    <div class="informacoes-ataque">
+                        <span>ATK/ 90</span>
+                        <span>DEF/ 160</span>
+                    </div>
+                </div>
+            </li>
+
+            <li class="cartao fundo-1">
+                <div class="carta-virada"></div>
+
+                <h2 class="nome">Serra EX (TIPO NORMAL)</h2>
+
+                <div class="nivel-carta">
+                    <span class="estrelanormal"></span>
+                    <span class="estrelanormal"></span>
+                    <span class="estrelanormal"></span>
+
+                </div>
+
+                <img src="image/cartaserra.jpg" alt="Serra EX (TIPO NORMAL)" class="imagem-carta" />
+
+                <div class="informacoes">
+
+                    <p class="descricao">
+                        HABILIDADE: Fenix: A carta do seu Oponentefora esta Em Chamas.
+                    </p>
+
+                    <div class="informacoes-ataque">
+                        <span>ATK/ 90</span>
+                        <span>DEF/ 160</span>
+                    </div>
+                </div>
+            </li>
+
+            <li class="cartao fundo-6">
+                <div class="carta-virada"></div>
+
+                <h2 class="nome">Fusrobya EX (TIPO SANGUE)</h2>
+
+                <div class="nivel-carta">
+                    <span class="estrelasangue"></span>
+                    <span class="estrelasangue"></span>
+                    <span class="estrelasangue"></span>
+                    <span class="estrelasangue"></span>
+
+                </div>
+
+                <img src="image/cartafusrobya.jpg" alt="Fusrobya EX (TIPO SANGUE)" class="imagem-carta" />
+
+                <div class="informacoes">
+
+                    <p class="descricao">
+                        HABILIDADE: Lâmina Sangrenta: Quando esta criatura causa dano de combate a um jogador, você
+                        ganha 1 ponto de vida.
+                    </p>
+
+                    <div class="informacoes-ataque">
+                        <span>ATK/ 100</span>
+                        <span>DEF/ 160</span>
+                    </div>
+                </div>
+            </li>
+
+            <li class="cartao fundo-2">
+                <div class="carta-virada"></div>
+
+                <h2 class="nome">Amora (TIPO ENERGIA)</h2>
+
+                <div class="nivel-carta">
+
+                    <span class="estrelamedo"></span>
+
+                </div>
+
+                <img src="image/cartaamorinha.jpg" alt="Amora (TIPO ENERGIA)" class="imagem-carta" />
+
+                <div class="informacoes">
+
+                    <p class="descricao">
+                        ENERGIA: Utilize essa carta como energia para um Especialista do Elemento M.E.D.O<BR>
+                    </p>
+
+                    <div class="informacoes-ataque">
+                        <span>(Vale por UMA energia)</span>
+
+                    </div>
+                </div>
+            </li>
+
+            <li class="cartao fundo-3">
+                <div class="carta-virada"></div>
+
+                <h2 class="nome">Denix (TIPO ENERGIA)</h2>
+
+                <div class="nivel-carta">
+                    <span class="estrelaobstinado"></span>
+
+                </div>
+
+                <img src="image/cartadenix.jpg" alt="Denix (TIPO ENERGIA)" class="imagem-carta" />
+
+                <div class="informacoes">
+
+                    <p class="descricao">
+                        ENERGIA: Utilize essa carta como energia para um Especialista do Elemento OBSTINADOS<BR>
+                    </p>
+
+                    <div class="informacoes-ataque">
+                        <span>(Vale por UMA energia)</span>
+                    </div>
+                </div>
+            </li>
+
+            <li class="cartao fundo-4">
+                <div class="carta-virada"></div>
+
+                <h2 class="nome">Milo (TIPO ENERGIA)</h2>
+
+                <div class="nivel-carta">
+                    <span class="estrelagangue"></span>
+
+                </div>
+
+                <img src="image/cartamilo.jpg" alt="Milo (TIPO ENERGIA)" class="imagem-carta" />
+
+                <div class="informacoes">
+
+                    <p class="descricao">
+                        ENERGIA: Utilize essa carta como energia para um Especialista do Elemento GANGUE<BR>
+                    </p>
+
+                    <div class="informacoes-ataque">
+                        <span>(Vale por UMA energia)</span>
+                    </div>
+                </div>
+            </li>
+
+            <li class="cartao fundo-5">
+                <div class="carta-virada"></div>
+
+                <h2 class="nome">Gris (TIPO ENERGIA)</h2>
+
+                <div class="nivel-carta">
+                    <span class="estrelaarkanya"></span>
+
+                </div>
+
+                <img src="image/cartagris.jpg" alt="Gris (TIPO ENERGIA)" class="imagem-carta" />
+
+                <div class="informacoes">
+
+                    <p class="descricao">
+                        ENERGIA: Utilize essa carta como energia para um Especialista do Elemento ARKANYA<BR>
+
+                    </p>
+
+                    <div class="informacoes-ataque">
+                        <span>(Vale por UMA energia)</span>
+                    </div>
+                </div>
+            </li>
+
+            <li class="cartao fundo-6">
+                <div class="carta-virada"></div>
+
+                <h2 class="nome">Trevor (TIPO ENERGIA)</h2>
+
+                <div class="nivel-carta">
+                    <span class="estrelaarka"></span>
+
+                </div>
+
+                <img src="image/cartatrevor.jpg" alt="Trevor (TIPO ENERGIA)" class="imagem-carta" />
+
+                <div class="informacoes">
+
+                    <p class="descricao">
+                        ENERGIA: Utilize essa carta como energia para um Especialista do Elemento ARKA<BR>
+
+                    </p>
+
+                    <div class="informacoes-ataque">
+                        <span>(Vale por UMA energia)</span>
+
+                    </div>
+                </div>
+            </li>
+
+            <li class="cartao fundo-7">
+                <div class="carta-virada"></div>
+
+                <h2 class="nome">Iris (TIPO ENERGIA)</h2>
+
+                <div class="nivel-carta">
+                    <span class="estreladiluicao"></span>
+
+                </div>
+
+                <img src="image/cartairis.jpg" alt="Iris (TIPO ENERGIA)" class="imagem-carta" />
+
+                <div class="informacoes">
+
+                    <p class="descricao">
+                        ENERGIA: Utilize essa carta como energia para um Especialista do Elemento DILUIÇÃO<BR>
+                        (Vale por UMA energia)
+                    </p>
+
+                    <div class="informacoes-ataque">
+                        <span>(Vale por UMA energia)</span>
+                    </div>
+                </div>
+            </li>
+
+            <li class="cartao fundo-1">
+                <div class="carta-virada"></div>
+
+                <h2 class="nome">Gohan Groove (TIPO ENERGIA)</h2>
+
+                <div class="nivel-carta">
+                    <span class="estrelanormal"></span>
+
+                </div>
+
+                <img src="image/cartagohan.jpg" alt="Gohan Groove (TIPO ENERGIA)" class="imagem-carta" />
+
+                <div class="informacoes">
+
+                    <p class="descricao">
+                        ENERGIA: Utilize essa carta como energia para um Especialista do Elemento NORMAL<BR>
+                    </p>
+
+                    <div class="informacoes-ataque">
+                        <span>(Vale por UMA energia)</span>
+
+                    </div>
+                </div>
+            </li>
+
+            <li class="cartao fundo-7">
+                <div class="carta-virada"></div>
+
+                <h2 class="nome">Hórus (TIPO ENERGIA)</h2>
+
+                <div class="nivel-carta">
+                    <span class="estrelasangue"></span>
+
+                </div>
+
+                <img src="image/cartahorus.jpg" alt="horus (TIPO ENERGIA)" class="imagem-carta" />
+
+                <div class="informacoes">
+
+                    <p class="descricao">
+                        ENERGIA: Utilize essa carta como energia para um Especialista do Elemento SANGUE<BR>
+                    </p>
+
+                    <div class="informacoes-ataque">
+                        <span>(Vale por UMA energia)</span>
+
+                    </div>
+                </div>
+            </li>
+
+            <li class="cartao fundo-2">
+                <div class="carta-virada"></div>
+
+                <h2 class="nome">Araldo (TIPO SUPORTE)</h2>
+
+                <div class="nivel-carta">
+
+                </div>
+
+                <img src="image/cartaaraldo.jpg" alt="Araldo (TIPO SUPORTE)" class="imagem-carta" />
+
+                <div class="informacoes">
+
+                    <p class="descricao">
+                        SUPORTE: Se você tiver uma carta Especialista FUNBABE, utilize esse suporte para torná-la ativa
+                        em suas mãos<BR>
+
+                    </p>
+
+                    <div class="informacoes-ataque">
+                        <span>(Vocês só pode utilizar UMA vez por rodada)</span>
+
+                    </div>
+                </div>
+            </li>
+
+            <li class="cartao fundo-3">
+                <div class="carta-virada"></div>
+
+                <h2 class="nome">Bia Haux (TIPO SUPORTE)</h2>
+
+                <div class="nivel-carta">
+
+                </div>
+
+                <img src="image/cartabiaraux.jpg" alt="Bia Haux (TIPO SUPORTE)" class="imagem-carta" />
+
+                <div class="informacoes">
+
+                    <p class="descricao">
+                        SUPORTE: Utiliza essa carta Especialista do elemento ARKANYA para receber duas Energias<BR>
+                    </p>
+
+                    <div class="informacoes-ataque">
+                        <span>(Vocês só pode utilizar UMA vez por rodada)</span>
+
+                    </div>
+                </div>
+            </li>
+
+            <li class="cartao fundo-4">
+                <div class="carta-virada"></div>
+
+                <h2 class="nome">Leonardo Diebmann (TIPO SUPORTE)</h2>
+
+                <div class="nivel-carta">
+
+                </div>
+
+                <img src="image/cartaleonardo.jpg" alt="Leonardo Diebmann (TIPO SUPORTE)" class="imagem-carta" />
+
+                <div class="informacoes">
+
+                    <p class="descricao">
+                        SUPORTE: Ao utilizar este suporte com algum Especialista do elemento GANGUE, ele ganha +30 de
+                        dano no seu ataque<BR>
+                    </p>
+
+                    <div class="informacoes-ataque">
+                        <span>(Vocês só pode utilizar UMA por rodada)</span>
+
+                    </div>
+                </div>
+            </li>
+
+            <li class="cartao fundo-5">
+                <div class="carta-virada"></div>
+
+                <h2 class="nome">M.E.D.O (TIPO SUPORTE)</h2>
+
+                <div class="nivel-carta">
+
+                </div>
+
+                <img src="image/cartamedo.jpg" alt="Medo (TIPO SUPORTE)" class="imagem-carta" />
+
+                <div class="informacoes">
+
+                    <p class="descricao">
+                        SUPORTE: Ao utilizar este suporte com algum Especialista do elemento MEDO, cura +20 de vida.<BR>
+                    </p>
+
+                    <div class="informacoes-ataque">
+                        <span>(Vocês só pode utilizar UMA carta por rodada)</span>
+
+                    </div>
+                </div>
+            </li>
+
+            <li class="cartao fundo-5">
+                <div class="carta-virada"></div>
+
+                <h2 class="nome">Ratomano (TIPO SUPORTE)</h2>
+
+                <div class="nivel-carta">
+
+                </div>
+
+                <img src="image/cartaratomano.jpg" alt="Medo (TIPO SUPORTE)" class="imagem-carta" />
+
+                <div class="informacoes">
+
+                    <p class="descricao">
+                        SUPORTE: Ao utilizar este suporte, Gilberto destroça uma das cartas (Aleatoriamente) doDeck do
+                        seu Oponente, ele não poderá comprá-la.<BR>
+                    </p>
+
+                    <div class="informacoes-ataque">
+                        <span>(Vocês só pode utilizar UMA carta por rodada)</span>
+
+                    </div>
+                </div>
+            </li>
+
+        </ul><button class="btn-seta btn-avancar" id="btn-avancar">
+            <img src="image/seta.png" alt="seta-avançar">
+
+        </button>
+    </main>
+    <script src="js/index.js"></script>
+</body>
+
+</html>
